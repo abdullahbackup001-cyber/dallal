@@ -1,0 +1,358 @@
+[
+  {
+    "id": "iphone15pro_256",
+    "product_name_ar": "آيفون 15 برو 256 جيجا",
+    "product_name_en": "iPhone 15 Pro 256GB",
+    "category": "electronics",
+    "brand": "Apple",
+    "search_keywords": ["ايفون 15 برو", "iphone 15 pro", "ايفون 15", "iPhone 15"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 4599, "delivery_fee": 0, "total_price": 4599, "product_url": "https://www.amazon.sa/s?k=iphone+15+pro+256gb", "affiliate_url": "https://www.amazon.sa/s?k=iphone+15+pro+256gb&tag=YOUR_TAG_HERE", "last_verified": "2025-04-20", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "extra", "platform_name_ar": "إكسترا", "platform_name_en": "eXtra", "price": 4699, "delivery_fee": 0, "total_price": 4699, "product_url": "https://www.extra.com/en-sa/search?q=iphone+15+pro", "affiliate_url": "https://www.extra.com/en-sa/search?q=iphone+15+pro", "last_verified": "2025-04-20", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "jarir", "platform_name_ar": "جرير", "platform_name_en": "Jarir", "price": 4649, "delivery_fee": 0, "total_price": 4649, "product_url": "https://www.jarir.com/sa-en/catalogsearch/result/?q=iphone+15+pro", "affiliate_url": "https://www.jarir.com/sa-en/catalogsearch/result/?q=iphone+15+pro", "last_verified": "2025-04-20", "verified_by": "manual", "confidence": "high", "in_stock": true }
+    ]
+  },
+  {
+    "id": "samsung_s25_256",
+    "product_name_ar": "سامسونج جالكسي S25 256 جيجا",
+    "product_name_en": "Samsung Galaxy S25 256GB",
+    "category": "electronics",
+    "brand": "Samsung",
+    "search_keywords": ["سامسونج s25", "samsung s25", "جالكسي s25", "galaxy s25"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 3199, "delivery_fee": 0, "total_price": 3199, "product_url": "https://www.amazon.sa/s?k=samsung+galaxy+s25", "affiliate_url": "https://www.amazon.sa/s?k=samsung+galaxy+s25&tag=YOUR_TAG_HERE", "last_verified": "2025-04-20", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "noon_sa", "platform_name_ar": "نون", "platform_name_en": "Noon SA", "price": 3149, "delivery_fee": 0, "total_price": 3149, "product_url": "https://www.noon.com/saudi-ar/?q=samsung+galaxy+s25", "affiliate_url": "https://www.noon.com/saudi-ar/?q=samsung+galaxy+s25", "last_verified": "2025-04-19", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "extra", "platform_name_ar": "إكسترا", "platform_name_en": "eXtra", "price": 3299, "delivery_fee": 0, "total_price": 3299, "product_url": "https://www.extra.com/en-sa/search?q=samsung+galaxy+s25", "affiliate_url": "https://www.extra.com/en-sa/search?q=samsung+galaxy+s25", "last_verified": "2025-04-20", "verified_by": "manual", "confidence": "medium", "in_stock": true }
+    ]
+  },
+  {
+    "id": "airpods_pro2",
+    "product_name_ar": "إيربودز برو الجيل الثاني",
+    "product_name_en": "AirPods Pro 2nd Gen",
+    "category": "electronics",
+    "brand": "Apple",
+    "search_keywords": ["ايربود برو", "airpods pro", "ايربودز برو 2", "airpods pro 2"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 899, "delivery_fee": 0, "total_price": 899, "product_url": "https://www.amazon.sa/s?k=airpods+pro+2", "affiliate_url": "https://www.amazon.sa/s?k=airpods+pro+2&tag=YOUR_TAG_HERE", "last_verified": "2025-04-21", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "extra", "platform_name_ar": "إكسترا", "platform_name_en": "eXtra", "price": 949, "delivery_fee": 0, "total_price": 949, "product_url": "https://www.extra.com/en-sa/search?q=airpods+pro", "affiliate_url": "https://www.extra.com/en-sa/search?q=airpods+pro", "last_verified": "2025-04-21", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "jarir", "platform_name_ar": "جرير", "platform_name_en": "Jarir", "price": 929, "delivery_fee": 0, "total_price": 929, "product_url": "https://www.jarir.com/sa-en/catalogsearch/result/?q=airpods+pro", "affiliate_url": "https://www.jarir.com/sa-en/catalogsearch/result/?q=airpods+pro", "last_verified": "2025-04-18", "verified_by": "manual", "confidence": "high", "in_stock": true }
+    ]
+  },
+  {
+    "id": "ps5_console",
+    "product_name_ar": "بلاي ستيشن 5",
+    "product_name_en": "PlayStation 5",
+    "category": "electronics",
+    "brand": "Sony",
+    "search_keywords": ["بلاي ستيشن 5", "ps5", "playstation 5", "بلايستيشن"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 1899, "delivery_fee": 0, "total_price": 1899, "product_url": "https://www.amazon.sa/s?k=playstation+5", "affiliate_url": "https://www.amazon.sa/s?k=playstation+5&tag=YOUR_TAG_HERE", "last_verified": "2025-04-20", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "extra", "platform_name_ar": "إكسترا", "platform_name_en": "eXtra", "price": 1949, "delivery_fee": 0, "total_price": 1949, "product_url": "https://www.extra.com/en-sa/search?q=playstation+5", "affiliate_url": "https://www.extra.com/en-sa/search?q=playstation+5", "last_verified": "2025-04-19", "verified_by": "manual", "confidence": "high", "in_stock": false },
+      { "platform_id": "jarir", "platform_name_ar": "جرير", "platform_name_en": "Jarir", "price": 1899, "delivery_fee": 0, "total_price": 1899, "product_url": "https://www.jarir.com/sa-en/catalogsearch/result/?q=playstation+5", "affiliate_url": "https://www.jarir.com/sa-en/catalogsearch/result/?q=playstation+5", "last_verified": "2025-04-20", "verified_by": "manual", "confidence": "high", "in_stock": true }
+    ]
+  },
+  {
+    "id": "dell_laptop_i7",
+    "product_name_ar": "لابتوب ديل انسبايرون i7",
+    "product_name_en": "Dell Inspiron 15 i7",
+    "category": "electronics",
+    "brand": "Dell",
+    "search_keywords": ["لابتوب ديل", "dell laptop", "ديل انسبايرون", "dell inspiron"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 2799, "delivery_fee": 0, "total_price": 2799, "product_url": "https://www.amazon.sa/s?k=dell+inspiron+i7", "affiliate_url": "https://www.amazon.sa/s?k=dell+inspiron+i7&tag=YOUR_TAG_HERE", "last_verified": "2025-04-18", "verified_by": "manual", "confidence": "medium", "in_stock": true },
+      { "platform_id": "extra", "platform_name_ar": "إكسترا", "platform_name_en": "eXtra", "price": 2849, "delivery_fee": 0, "total_price": 2849, "product_url": "https://www.extra.com/en-sa/search?q=dell+inspiron", "affiliate_url": "https://www.extra.com/en-sa/search?q=dell+inspiron", "last_verified": "2025-04-18", "verified_by": "manual", "confidence": "medium", "in_stock": true }
+    ]
+  },
+  {
+    "id": "dyson_v15",
+    "product_name_ar": "دايسون V15 ديتكت",
+    "product_name_en": "Dyson V15 Detect",
+    "category": "electronics",
+    "brand": "Dyson",
+    "search_keywords": ["دايسون v15", "dyson v15", "مكنسة دايسون", "dyson vacuum"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 2199, "delivery_fee": 0, "total_price": 2199, "product_url": "https://www.amazon.sa/s?k=dyson+v15", "affiliate_url": "https://www.amazon.sa/s?k=dyson+v15&tag=YOUR_TAG_HERE", "last_verified": "2025-04-17", "verified_by": "manual", "confidence": "medium", "in_stock": true },
+      { "platform_id": "noon_sa", "platform_name_ar": "نون", "platform_name_en": "Noon SA", "price": 2099, "delivery_fee": 0, "total_price": 2099, "product_url": "https://www.noon.com/saudi-ar/?q=dyson+v15", "affiliate_url": "https://www.noon.com/saudi-ar/?q=dyson+v15", "last_verified": "2025-04-17", "verified_by": "manual", "confidence": "medium", "in_stock": true }
+    ]
+  },
+  {
+    "id": "apple_watch_s9",
+    "product_name_ar": "ابل ووتش سيريس 9",
+    "product_name_en": "Apple Watch Series 9 41mm",
+    "category": "electronics",
+    "brand": "Apple",
+    "search_keywords": ["ابل ووتش", "apple watch", "ساعة ابل", "apple watch series 9"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 1499, "delivery_fee": 0, "total_price": 1499, "product_url": "https://www.amazon.sa/s?k=apple+watch+series+9", "affiliate_url": "https://www.amazon.sa/s?k=apple+watch+series+9&tag=YOUR_TAG_HERE", "last_verified": "2025-04-20", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "extra", "platform_name_ar": "إكسترا", "platform_name_en": "eXtra", "price": 1549, "delivery_fee": 0, "total_price": 1549, "product_url": "https://www.extra.com/en-sa/search?q=apple+watch+series+9", "affiliate_url": "https://www.extra.com/en-sa/search?q=apple+watch+series+9", "last_verified": "2025-04-20", "verified_by": "manual", "confidence": "high", "in_stock": true }
+    ]
+  },
+  {
+    "id": "samsung_tv_55",
+    "product_name_ar": "شاشة سامسونج 55 بوصة 4K",
+    "product_name_en": "Samsung 55 inch 4K Smart TV",
+    "category": "electronics",
+    "brand": "Samsung",
+    "search_keywords": ["تلفزيون سامسونج 55", "samsung tv 55", "شاشة سامسونج", "samsung 4k"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 1799, "delivery_fee": 0, "total_price": 1799, "product_url": "https://www.amazon.sa/s?k=samsung+55+4k+tv", "affiliate_url": "https://www.amazon.sa/s?k=samsung+55+4k+tv&tag=YOUR_TAG_HERE", "last_verified": "2025-04-19", "verified_by": "manual", "confidence": "medium", "in_stock": true },
+      { "platform_id": "noon_sa", "platform_name_ar": "نون", "platform_name_en": "Noon SA", "price": 1749, "delivery_fee": 0, "total_price": 1749, "product_url": "https://www.noon.com/saudi-ar/?q=samsung+55+4k", "affiliate_url": "https://www.noon.com/saudi-ar/?q=samsung+55+4k", "last_verified": "2025-04-19", "verified_by": "manual", "confidence": "medium", "in_stock": true },
+      { "platform_id": "extra", "platform_name_ar": "إكسترا", "platform_name_en": "eXtra", "price": 1849, "delivery_fee": 0, "total_price": 1849, "product_url": "https://www.extra.com/en-sa/search?q=samsung+tv+55", "affiliate_url": "https://www.extra.com/en-sa/search?q=samsung+tv+55", "last_verified": "2025-04-19", "verified_by": "manual", "confidence": "medium", "in_stock": true }
+    ]
+  },
+  {
+    "id": "ipad_air_m2",
+    "product_name_ar": "آيباد اير M2 11 بوصة",
+    "product_name_en": "iPad Air M2 11 inch",
+    "category": "electronics",
+    "brand": "Apple",
+    "search_keywords": ["ايباد اير", "ipad air", "ايباد m2", "ipad air m2"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 2599, "delivery_fee": 0, "total_price": 2599, "product_url": "https://www.amazon.sa/s?k=ipad+air+m2", "affiliate_url": "https://www.amazon.sa/s?k=ipad+air+m2&tag=YOUR_TAG_HERE", "last_verified": "2025-04-20", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "extra", "platform_name_ar": "إكسترا", "platform_name_en": "eXtra", "price": 2649, "delivery_fee": 0, "total_price": 2649, "product_url": "https://www.extra.com/en-sa/search?q=ipad+air+m2", "affiliate_url": "https://www.extra.com/en-sa/search?q=ipad+air+m2", "last_verified": "2025-04-20", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "jarir", "platform_name_ar": "جرير", "platform_name_en": "Jarir", "price": 2629, "delivery_fee": 0, "total_price": 2629, "product_url": "https://www.jarir.com/sa-en/catalogsearch/result/?q=ipad+air+m2", "affiliate_url": "https://www.jarir.com/sa-en/catalogsearch/result/?q=ipad+air+m2", "last_verified": "2025-04-18", "verified_by": "manual", "confidence": "high", "in_stock": true }
+    ]
+  },
+  {
+    "id": "canon_eos_r50",
+    "product_name_ar": "كاميرا كانون EOS R50",
+    "product_name_en": "Canon EOS R50 Camera",
+    "category": "electronics",
+    "brand": "Canon",
+    "search_keywords": ["كاميرا كانون", "canon r50", "canon eos r50", "كانون"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 2299, "delivery_fee": 0, "total_price": 2299, "product_url": "https://www.amazon.sa/s?k=canon+eos+r50", "affiliate_url": "https://www.amazon.sa/s?k=canon+eos+r50&tag=YOUR_TAG_HERE", "last_verified": "2025-04-15", "verified_by": "manual", "confidence": "medium", "in_stock": true },
+      { "platform_id": "jarir", "platform_name_ar": "جرير", "platform_name_en": "Jarir", "price": 2349, "delivery_fee": 0, "total_price": 2349, "product_url": "https://www.jarir.com/sa-en/catalogsearch/result/?q=canon+r50", "affiliate_url": "https://www.jarir.com/sa-en/catalogsearch/result/?q=canon+r50", "last_verified": "2025-04-15", "verified_by": "manual", "confidence": "medium", "in_stock": true }
+    ]
+  },
+  {
+    "id": "xbox_series_x",
+    "product_name_ar": "إكس بوكس سيريس X",
+    "product_name_en": "Xbox Series X",
+    "category": "electronics",
+    "brand": "Microsoft",
+    "search_keywords": ["اكس بوكس", "xbox series x", "xbox", "إكسبوكس"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 1849, "delivery_fee": 0, "total_price": 1849, "product_url": "https://www.amazon.sa/s?k=xbox+series+x", "affiliate_url": "https://www.amazon.sa/s?k=xbox+series+x&tag=YOUR_TAG_HERE", "last_verified": "2025-04-20", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "extra", "platform_name_ar": "إكسترا", "platform_name_en": "eXtra", "price": 1899, "delivery_fee": 0, "total_price": 1899, "product_url": "https://www.extra.com/en-sa/search?q=xbox+series+x", "affiliate_url": "https://www.extra.com/en-sa/search?q=xbox+series+x", "last_verified": "2025-04-20", "verified_by": "manual", "confidence": "high", "in_stock": true }
+    ]
+  },
+  {
+    "id": "sony_wh1000xm5",
+    "product_name_ar": "سماعات سوني WH-1000XM5",
+    "product_name_en": "Sony WH-1000XM5 Headphones",
+    "category": "electronics",
+    "brand": "Sony",
+    "search_keywords": ["سماعات سوني", "sony wh1000xm5", "sony headphones", "سوني xm5"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 1199, "delivery_fee": 0, "total_price": 1199, "product_url": "https://www.amazon.sa/s?k=sony+wh1000xm5", "affiliate_url": "https://www.amazon.sa/s?k=sony+wh1000xm5&tag=YOUR_TAG_HERE", "last_verified": "2025-04-19", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "noon_sa", "platform_name_ar": "نون", "platform_name_en": "Noon SA", "price": 1149, "delivery_fee": 0, "total_price": 1149, "product_url": "https://www.noon.com/saudi-ar/?q=sony+xm5", "affiliate_url": "https://www.noon.com/saudi-ar/?q=sony+xm5", "last_verified": "2025-04-19", "verified_by": "manual", "confidence": "medium", "in_stock": true }
+    ]
+  },
+  {
+    "id": "macbook_air_m3",
+    "product_name_ar": "ماك بوك اير M3 13 بوصة",
+    "product_name_en": "MacBook Air M3 13-inch",
+    "category": "electronics",
+    "brand": "Apple",
+    "search_keywords": ["ماك بوك اير", "macbook air m3", "macbook m3", "لابتوب ابل"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 4299, "delivery_fee": 0, "total_price": 4299, "product_url": "https://www.amazon.sa/s?k=macbook+air+m3", "affiliate_url": "https://www.amazon.sa/s?k=macbook+air+m3&tag=YOUR_TAG_HERE", "last_verified": "2025-04-20", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "extra", "platform_name_ar": "إكسترا", "platform_name_en": "eXtra", "price": 4399, "delivery_fee": 0, "total_price": 4399, "product_url": "https://www.extra.com/en-sa/search?q=macbook+air+m3", "affiliate_url": "https://www.extra.com/en-sa/search?q=macbook+air+m3", "last_verified": "2025-04-20", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "jarir", "platform_name_ar": "جرير", "platform_name_en": "Jarir", "price": 4349, "delivery_fee": 0, "total_price": 4349, "product_url": "https://www.jarir.com/sa-en/catalogsearch/result/?q=macbook+air+m3", "affiliate_url": "https://www.jarir.com/sa-en/catalogsearch/result/?q=macbook+air+m3", "last_verified": "2025-04-20", "verified_by": "manual", "confidence": "high", "in_stock": true }
+    ]
+  },
+  {
+    "id": "samsung_s24_ultra",
+    "product_name_ar": "سامسونج جالكسي S24 الترا",
+    "product_name_en": "Samsung Galaxy S24 Ultra 256GB",
+    "category": "electronics",
+    "brand": "Samsung",
+    "search_keywords": ["سامسونج s24 الترا", "samsung s24 ultra", "جالكسي الترا"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 3899, "delivery_fee": 0, "total_price": 3899, "product_url": "https://www.amazon.sa/s?k=samsung+s24+ultra", "affiliate_url": "https://www.amazon.sa/s?k=samsung+s24+ultra&tag=YOUR_TAG_HERE", "last_verified": "2025-04-21", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "noon_sa", "platform_name_ar": "نون", "platform_name_en": "Noon SA", "price": 3799, "delivery_fee": 0, "total_price": 3799, "product_url": "https://www.noon.com/saudi-ar/?q=samsung+s24+ultra", "affiliate_url": "https://www.noon.com/saudi-ar/?q=samsung+s24+ultra", "last_verified": "2025-04-21", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "extra", "platform_name_ar": "إكسترا", "platform_name_en": "eXtra", "price": 3999, "delivery_fee": 0, "total_price": 3999, "product_url": "https://www.extra.com/en-sa/search?q=samsung+s24+ultra", "affiliate_url": "https://www.extra.com/en-sa/search?q=samsung+s24+ultra", "last_verified": "2025-04-21", "verified_by": "manual", "confidence": "high", "in_stock": true }
+    ]
+  },
+  {
+    "id": "hp_printer_laserjet",
+    "product_name_ar": "طابعة HP LaserJet Pro",
+    "product_name_en": "HP LaserJet Pro Printer",
+    "category": "electronics",
+    "brand": "HP",
+    "search_keywords": ["طابعة hp", "hp laserjet", "طابعة ليزر", "hp printer"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 699, "delivery_fee": 0, "total_price": 699, "product_url": "https://www.amazon.sa/s?k=hp+laserjet+pro", "affiliate_url": "https://www.amazon.sa/s?k=hp+laserjet+pro&tag=YOUR_TAG_HERE", "last_verified": "2025-04-15", "verified_by": "manual", "confidence": "medium", "in_stock": true },
+      { "platform_id": "jarir", "platform_name_ar": "جرير", "platform_name_en": "Jarir", "price": 729, "delivery_fee": 0, "total_price": 729, "product_url": "https://www.jarir.com/sa-en/catalogsearch/result/?q=hp+laserjet", "affiliate_url": "https://www.jarir.com/sa-en/catalogsearch/result/?q=hp+laserjet", "last_verified": "2025-04-15", "verified_by": "manual", "confidence": "medium", "in_stock": true }
+    ]
+  },
+  {
+    "id": "samsung_tv_65_qled",
+    "product_name_ar": "تلفزيون سامسونج 65 بوصة QLED 4K",
+    "product_name_en": "Samsung 65 inch QLED 4K Smart TV",
+    "category": "electronics", "brand": "Samsung",
+    "search_keywords": ["تلفزيون سامسونج 65", "samsung qled 65", "شاشة 65 سامسونج", "samsung 65 qled"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 3299, "delivery_fee": 0, "total_price": 3299, "product_url": "https://www.amazon.sa/s?k=samsung+65+qled", "affiliate_url": "https://www.amazon.sa/s?k=samsung+65+qled&tag=YOUR_TAG_HERE", "last_verified": "2025-04-22", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "extra", "platform_name_ar": "إكسترا", "platform_name_en": "eXtra", "price": 3499, "delivery_fee": 0, "total_price": 3499, "product_url": "https://www.extra.com/en-sa/search?q=samsung+65+qled", "affiliate_url": "https://www.extra.com/en-sa/search?q=samsung+65+qled", "last_verified": "2025-04-22", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "noon_sa", "platform_name_ar": "نون", "platform_name_en": "Noon SA", "price": 3199, "delivery_fee": 0, "total_price": 3199, "product_url": "https://www.noon.com/saudi-ar/?q=samsung+65+qled", "affiliate_url": "https://www.noon.com/saudi-ar/?q=samsung+65+qled", "last_verified": "2025-04-21", "verified_by": "manual", "confidence": "medium", "in_stock": true }
+    ]
+  },
+  {
+    "id": "ipad_pro_m4_11",
+    "product_name_ar": "آيباد برو M4 11 بوصة",
+    "product_name_en": "iPad Pro M4 11-inch",
+    "category": "electronics", "brand": "Apple",
+    "search_keywords": ["ايباد برو m4", "ipad pro m4", "ايباد برو 11", "ipad pro 11"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 4199, "delivery_fee": 0, "total_price": 4199, "product_url": "https://www.amazon.sa/s?k=ipad+pro+m4+11", "affiliate_url": "https://www.amazon.sa/s?k=ipad+pro+m4+11&tag=YOUR_TAG_HERE", "last_verified": "2025-04-20", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "extra", "platform_name_ar": "إكسترا", "platform_name_en": "eXtra", "price": 4299, "delivery_fee": 0, "total_price": 4299, "product_url": "https://www.extra.com/en-sa/search?q=ipad+pro+m4", "affiliate_url": "https://www.extra.com/en-sa/search?q=ipad+pro+m4", "last_verified": "2025-04-20", "verified_by": "manual", "confidence": "high", "in_stock": true }
+    ]
+  },
+  {
+    "id": "dji_mini4_pro",
+    "product_name_ar": "طائرة DJI Mini 4 Pro",
+    "product_name_en": "DJI Mini 4 Pro Drone",
+    "category": "electronics", "brand": "DJI",
+    "search_keywords": ["dji mini 4", "طائرة dji", "درون dji", "dji drone"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 1799, "delivery_fee": 0, "total_price": 1799, "product_url": "https://www.amazon.sa/s?k=dji+mini+4+pro", "affiliate_url": "https://www.amazon.sa/s?k=dji+mini+4+pro&tag=YOUR_TAG_HERE", "last_verified": "2025-04-18", "verified_by": "manual", "confidence": "medium", "in_stock": true },
+      { "platform_id": "jarir", "platform_name_ar": "جرير", "platform_name_en": "Jarir", "price": 1849, "delivery_fee": 0, "total_price": 1849, "product_url": "https://www.jarir.com/sa-en/catalogsearch/result/?q=dji+mini+4", "affiliate_url": "https://www.jarir.com/sa-en/catalogsearch/result/?q=dji+mini+4", "last_verified": "2025-04-18", "verified_by": "manual", "confidence": "medium", "in_stock": true }
+    ]
+  },
+  {
+    "id": "xiaomi_robot_vacuum",
+    "product_name_ar": "مكنسة شاومي روبوت",
+    "product_name_en": "Xiaomi Robot Vacuum Cleaner",
+    "category": "electronics", "brand": "Xiaomi",
+    "search_keywords": ["شاومي روبوت", "xiaomi robot vacuum", "مكنسة روبوت", "robot vacuum"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 799, "delivery_fee": 0, "total_price": 799, "product_url": "https://www.amazon.sa/s?k=xiaomi+robot+vacuum", "affiliate_url": "https://www.amazon.sa/s?k=xiaomi+robot+vacuum&tag=YOUR_TAG_HERE", "last_verified": "2025-04-19", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "noon_sa", "platform_name_ar": "نون", "platform_name_en": "Noon SA", "price": 749, "delivery_fee": 0, "total_price": 749, "product_url": "https://www.noon.com/saudi-ar/?q=xiaomi+robot+vacuum", "affiliate_url": "https://www.noon.com/saudi-ar/?q=xiaomi+robot+vacuum", "last_verified": "2025-04-19", "verified_by": "manual", "confidence": "high", "in_stock": true }
+    ]
+  },
+  {
+    "id": "hp_laptop_15",
+    "product_name_ar": "لابتوب HP 15 بوصة",
+    "product_name_en": "HP Laptop 15-inch",
+    "category": "electronics", "brand": "HP",
+    "search_keywords": ["لابتوب hp 15", "hp laptop 15", "لابتوب اچ بي", "hp 15"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 1899, "delivery_fee": 0, "total_price": 1899, "product_url": "https://www.amazon.sa/s?k=hp+laptop+15", "affiliate_url": "https://www.amazon.sa/s?k=hp+laptop+15&tag=YOUR_TAG_HERE", "last_verified": "2025-04-20", "verified_by": "manual", "confidence": "medium", "in_stock": true },
+      { "platform_id": "extra", "platform_name_ar": "إكسترا", "platform_name_en": "eXtra", "price": 1999, "delivery_fee": 0, "total_price": 1999, "product_url": "https://www.extra.com/en-sa/search?q=hp+laptop+15", "affiliate_url": "https://www.extra.com/en-sa/search?q=hp+laptop+15", "last_verified": "2025-04-20", "verified_by": "manual", "confidence": "medium", "in_stock": true }
+    ]
+  },
+  {
+    "id": "ps5_slim",
+    "product_name_ar": "بلاي ستيشن 5 سليم",
+    "product_name_en": "PlayStation 5 Slim",
+    "category": "electronics", "brand": "Sony",
+    "search_keywords": ["ps5 slim", "بلاي ستيشن 5 سليم", "playstation 5 slim", "ps5 الجديد"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 1749, "delivery_fee": 0, "total_price": 1749, "product_url": "https://www.amazon.sa/s?k=ps5+slim", "affiliate_url": "https://www.amazon.sa/s?k=ps5+slim&tag=YOUR_TAG_HERE", "last_verified": "2025-04-21", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "extra", "platform_name_ar": "إكسترا", "platform_name_en": "eXtra", "price": 1799, "delivery_fee": 0, "total_price": 1799, "product_url": "https://www.extra.com/en-sa/search?q=ps5+slim", "affiliate_url": "https://www.extra.com/en-sa/search?q=ps5+slim", "last_verified": "2025-04-21", "verified_by": "manual", "confidence": "high", "in_stock": true }
+    ]
+  },
+  {
+    "id": "xbox_series_s",
+    "product_name_ar": "إكس بوكس سيريس S",
+    "product_name_en": "Xbox Series S",
+    "category": "electronics", "brand": "Microsoft",
+    "search_keywords": ["xbox series s", "اكس بوكس s", "xbox s", "إكسبوكس سيريس s"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 1099, "delivery_fee": 0, "total_price": 1099, "product_url": "https://www.amazon.sa/s?k=xbox+series+s", "affiliate_url": "https://www.amazon.sa/s?k=xbox+series+s&tag=YOUR_TAG_HERE", "last_verified": "2025-04-20", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "jarir", "platform_name_ar": "جرير", "platform_name_en": "Jarir", "price": 1149, "delivery_fee": 0, "total_price": 1149, "product_url": "https://www.jarir.com/sa-en/catalogsearch/result/?q=xbox+series+s", "affiliate_url": "https://www.jarir.com/sa-en/catalogsearch/result/?q=xbox+series+s", "last_verified": "2025-04-20", "verified_by": "manual", "confidence": "high", "in_stock": true }
+    ]
+  },
+  {
+    "id": "samsung_tab_s9",
+    "product_name_ar": "سامسونج جالكسي تاب S9",
+    "product_name_en": "Samsung Galaxy Tab S9",
+    "category": "electronics", "brand": "Samsung",
+    "search_keywords": ["تاب سامسونج s9", "samsung tab s9", "galaxy tab s9", "تابلت سامسونج"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 2799, "delivery_fee": 0, "total_price": 2799, "product_url": "https://www.amazon.sa/s?k=samsung+galaxy+tab+s9", "affiliate_url": "https://www.amazon.sa/s?k=samsung+galaxy+tab+s9&tag=YOUR_TAG_HERE", "last_verified": "2025-04-19", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "noon_sa", "platform_name_ar": "نون", "platform_name_en": "Noon SA", "price": 2699, "delivery_fee": 0, "total_price": 2699, "product_url": "https://www.noon.com/saudi-ar/?q=samsung+tab+s9", "affiliate_url": "https://www.noon.com/saudi-ar/?q=samsung+tab+s9", "last_verified": "2025-04-19", "verified_by": "manual", "confidence": "high", "in_stock": true }
+    ]
+  },
+  {
+    "id": "bose_qc45",
+    "product_name_ar": "سماعات بوز QuietComfort 45",
+    "product_name_en": "Bose QuietComfort 45 Headphones",
+    "category": "electronics", "brand": "Bose",
+    "search_keywords": ["سماعات بوز", "bose qc45", "bose quietcomfort", "سماعات لاسلكية بوز"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 1299, "delivery_fee": 0, "total_price": 1299, "product_url": "https://www.amazon.sa/s?k=bose+qc45", "affiliate_url": "https://www.amazon.sa/s?k=bose+qc45&tag=YOUR_TAG_HERE", "last_verified": "2025-04-18", "verified_by": "manual", "confidence": "medium", "in_stock": true },
+      { "platform_id": "noon_sa", "platform_name_ar": "نون", "platform_name_en": "Noon SA", "price": 1199, "delivery_fee": 0, "total_price": 1199, "product_url": "https://www.noon.com/saudi-ar/?q=bose+qc45", "affiliate_url": "https://www.noon.com/saudi-ar/?q=bose+qc45", "last_verified": "2025-04-18", "verified_by": "manual", "confidence": "medium", "in_stock": true }
+    ]
+  },
+  {
+    "id": "lenovo_ideapad_15",
+    "product_name_ar": "لابتوب لينوفو IdeaPad 15",
+    "product_name_en": "Lenovo IdeaPad 15 Laptop",
+    "category": "electronics", "brand": "Lenovo",
+    "search_keywords": ["لينوفو", "lenovo ideapad", "لابتوب لينوفو", "lenovo laptop"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 1799, "delivery_fee": 0, "total_price": 1799, "product_url": "https://www.amazon.sa/s?k=lenovo+ideapad+15", "affiliate_url": "https://www.amazon.sa/s?k=lenovo+ideapad+15&tag=YOUR_TAG_HERE", "last_verified": "2025-04-17", "verified_by": "manual", "confidence": "medium", "in_stock": true },
+      { "platform_id": "jarir", "platform_name_ar": "جرير", "platform_name_en": "Jarir", "price": 1849, "delivery_fee": 0, "total_price": 1849, "product_url": "https://www.jarir.com/sa-en/catalogsearch/result/?q=lenovo+ideapad", "affiliate_url": "https://www.jarir.com/sa-en/catalogsearch/result/?q=lenovo+ideapad", "last_verified": "2025-04-17", "verified_by": "manual", "confidence": "medium", "in_stock": true }
+    ]
+  },
+  {
+    "id": "iphone16_128",
+    "product_name_ar": "آيفون 16 128 جيجا",
+    "product_name_en": "iPhone 16 128GB",
+    "category": "electronics", "brand": "Apple",
+    "search_keywords": ["ايفون 16", "iphone 16", "آيفون 16", "iPhone 16"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 3799, "delivery_fee": 0, "total_price": 3799, "product_url": "https://www.amazon.sa/s?k=iphone+16+128gb", "affiliate_url": "https://www.amazon.sa/s?k=iphone+16+128gb&tag=YOUR_TAG_HERE", "last_verified": "2025-04-22", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "extra", "platform_name_ar": "إكسترا", "platform_name_en": "eXtra", "price": 3899, "delivery_fee": 0, "total_price": 3899, "product_url": "https://www.extra.com/en-sa/search?q=iphone+16", "affiliate_url": "https://www.extra.com/en-sa/search?q=iphone+16", "last_verified": "2025-04-22", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "jarir", "platform_name_ar": "جرير", "platform_name_en": "Jarir", "price": 3849, "delivery_fee": 0, "total_price": 3849, "product_url": "https://www.jarir.com/sa-en/catalogsearch/result/?q=iphone+16", "affiliate_url": "https://www.jarir.com/sa-en/catalogsearch/result/?q=iphone+16", "last_verified": "2025-04-22", "verified_by": "manual", "confidence": "high", "in_stock": true }
+    ]
+  },
+  {
+    "id": "huawei_watch_gt4",
+    "product_name_ar": "هواوي ووتش GT4",
+    "product_name_en": "Huawei Watch GT4",
+    "category": "electronics", "brand": "Huawei",
+    "search_keywords": ["هواوي ووتش", "huawei watch gt4", "ساعة هواوي", "huawei gt4"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 749, "delivery_fee": 0, "total_price": 749, "product_url": "https://www.amazon.sa/s?k=huawei+watch+gt4", "affiliate_url": "https://www.amazon.sa/s?k=huawei+watch+gt4&tag=YOUR_TAG_HERE", "last_verified": "2025-04-18", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "noon_sa", "platform_name_ar": "نون", "platform_name_en": "Noon SA", "price": 699, "delivery_fee": 0, "total_price": 699, "product_url": "https://www.noon.com/saudi-ar/?q=huawei+watch+gt4", "affiliate_url": "https://www.noon.com/saudi-ar/?q=huawei+watch+gt4", "last_verified": "2025-04-18", "verified_by": "manual", "confidence": "high", "in_stock": true }
+    ]
+  },
+  {
+    "id": "samsung_s25_ultra",
+    "product_name_ar": "سامسونج جالكسي S25 الترا",
+    "product_name_en": "Samsung Galaxy S25 Ultra 256GB",
+    "category": "electronics", "brand": "Samsung",
+    "search_keywords": ["سامسونج s25 الترا", "samsung s25 ultra", "جالكسي s25 ultra", "s25 ultra"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 4499, "delivery_fee": 0, "total_price": 4499, "product_url": "https://www.amazon.sa/s?k=samsung+s25+ultra", "affiliate_url": "https://www.amazon.sa/s?k=samsung+s25+ultra&tag=YOUR_TAG_HERE", "last_verified": "2025-04-22", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "noon_sa", "platform_name_ar": "نون", "platform_name_en": "Noon SA", "price": 4399, "delivery_fee": 0, "total_price": 4399, "product_url": "https://www.noon.com/saudi-ar/?q=samsung+s25+ultra", "affiliate_url": "https://www.noon.com/saudi-ar/?q=samsung+s25+ultra", "last_verified": "2025-04-22", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "extra", "platform_name_ar": "إكسترا", "platform_name_en": "eXtra", "price": 4599, "delivery_fee": 0, "total_price": 4599, "product_url": "https://www.extra.com/en-sa/search?q=samsung+s25+ultra", "affiliate_url": "https://www.extra.com/en-sa/search?q=samsung+s25+ultra", "last_verified": "2025-04-22", "verified_by": "manual", "confidence": "high", "in_stock": true }
+    ]
+  },
+  {
+    "id": "jbl_charge5",
+    "product_name_ar": "سبيكر JBL Charge 5",
+    "product_name_en": "JBL Charge 5 Bluetooth Speaker",
+    "category": "electronics", "brand": "JBL",
+    "search_keywords": ["سبيكر jbl", "jbl charge 5", "مكبر صوت jbl", "jbl bluetooth"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 449, "delivery_fee": 0, "total_price": 449, "product_url": "https://www.amazon.sa/s?k=jbl+charge+5", "affiliate_url": "https://www.amazon.sa/s?k=jbl+charge+5&tag=YOUR_TAG_HERE", "last_verified": "2025-04-20", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "noon_sa", "platform_name_ar": "نون", "platform_name_en": "Noon SA", "price": 429, "delivery_fee": 0, "total_price": 429, "product_url": "https://www.noon.com/saudi-ar/?q=jbl+charge+5", "affiliate_url": "https://www.noon.com/saudi-ar/?q=jbl+charge+5", "last_verified": "2025-04-20", "verified_by": "manual", "confidence": "high", "in_stock": true }
+    ]
+  },
+  {
+    "id": "anker_powerbank_20k",
+    "product_name_ar": "باور بانك أنكر 20000 mAh",
+    "product_name_en": "Anker PowerBank 20000mAh",
+    "category": "electronics", "brand": "Anker",
+    "search_keywords": ["باور بانك انكر", "anker powerbank", "شاحن متنقل انكر", "anker 20000"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 159, "delivery_fee": 0, "total_price": 159, "product_url": "https://www.amazon.sa/s?k=anker+powerbank+20000", "affiliate_url": "https://www.amazon.sa/s?k=anker+powerbank+20000&tag=YOUR_TAG_HERE", "last_verified": "2025-04-21", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "noon_sa", "platform_name_ar": "نون", "platform_name_en": "Noon SA", "price": 149, "delivery_fee": 0, "total_price": 149, "product_url": "https://www.noon.com/saudi-ar/?q=anker+powerbank+20000", "affiliate_url": "https://www.noon.com/saudi-ar/?q=anker+powerbank+20000", "last_verified": "2025-04-21", "verified_by": "manual", "confidence": "high", "in_stock": true }
+    ]
+  }
+]

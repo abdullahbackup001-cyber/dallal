@@ -1,0 +1,705 @@
+[
+  {
+    "platform_id": "amazon_sa",
+    "name_ar": "أمازون السعودية",
+    "name_en": "Amazon Saudi Arabia",
+    "official_url": "https://www.amazon.sa",
+    "app_store_url": "https://apps.apple.com/sa/app/amazon-shopping/id297606951",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.amazon.mShop.android.shopping",
+    "categories": [
+      "electronics",
+      "general",
+      "groceries",
+      "books",
+      "fashion"
+    ],
+    "affiliate_program": {
+      "exists": true,
+      "program_name": "Amazon Associates SA",
+      "official_url": "https://affiliate-program.amazon.sa",
+      "network": "Amazon Direct",
+      "commission_range": "1-10% depending on category",
+      "cookie_window_days": 24,
+      "deep_link_support": true,
+      "verified_date": "2025-04"
+    },
+    "integration": {
+      "type": "affiliate_redirect",
+      "has_public_api": false,
+      "has_product_feed": false,
+      "search_method": "affiliate_link_with_keyword",
+      "deep_link_format": "https://www.amazon.sa/s?k={query}&tag={affiliate_id}",
+      "status": "ready_for_integration",
+      "difficulty": "low",
+      "notes": "Public affiliate program. Deep links supported."
+    },
+    "legal": {
+      "tos_allows_redirect": true,
+      "tos_allows_price_display": true,
+      "risk_level": "low"
+    },
+    "priority_score": 10
+  },
+  {
+    "platform_id": "noon_sa",
+    "name_ar": "نون السعودية",
+    "name_en": "Noon Saudi Arabia",
+    "official_url": "https://www.noon.com/saudi-ar",
+    "app_store_url": "https://apps.apple.com/sa/app/noon-online-shopping-app/id1127498492",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.noon.buyerapp",
+    "categories": [
+      "electronics",
+      "general",
+      "fashion",
+      "beauty"
+    ],
+    "affiliate_program": {
+      "exists": true,
+      "program_name": "Noon Affiliates",
+      "official_url": "https://noon.com/affiliates",
+      "network": "Noon Direct",
+      "commission_range": "2-8%",
+      "cookie_window_days": 30,
+      "deep_link_support": true,
+      "verified_date": "2025-04"
+    },
+    "integration": {
+      "type": "affiliate_redirect",
+      "has_public_api": false,
+      "search_method": "affiliate_link_with_keyword",
+      "deep_link_format": "https://www.noon.com/saudi-ar/?q={query}&ref={affiliate_id}",
+      "status": "ready_for_integration",
+      "difficulty": "low",
+      "notes": "Direct affiliate program via noon.com/affiliates."
+    },
+    "legal": {
+      "tos_allows_redirect": true,
+      "tos_allows_price_display": true,
+      "risk_level": "low"
+    },
+    "priority_score": 9
+  },
+  {
+    "platform_id": "jarir",
+    "name_ar": "مكتبة جرير",
+    "name_en": "Jarir Bookstore",
+    "official_url": "https://www.jarir.com",
+    "app_store_url": "https://apps.apple.com/sa/app/jarir-bookstore/id633040417",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.jarir.android",
+    "categories": [
+      "electronics",
+      "books",
+      "stationery"
+    ],
+    "affiliate_program": {
+      "exists": true,
+      "program_name": "Jarir Affiliate via ArabClicks",
+      "official_url": "https://www.arabclicks.com",
+      "network": "ArabClicks",
+      "commission_range": "2-5%",
+      "cookie_window_days": 30,
+      "deep_link_support": true,
+      "verified_date": "2025-04"
+    },
+    "integration": {
+      "type": "manual_redirect",
+      "has_public_api": false,
+      "search_method": "manual_redirect",
+      "deep_link_format": "https://www.jarir.com/sa-en/catalogsearch/result/?q={query}",
+      "status": "ready_for_integration",
+      "difficulty": "medium",
+      "notes": "Via ArabClicks network. Register at arabclicks.com first."
+    },
+    "legal": {
+      "tos_allows_redirect": true,
+      "tos_allows_price_display": false,
+      "risk_level": "low"
+    },
+    "priority_score": 8
+  },
+  {
+    "platform_id": "extra",
+    "name_ar": "إكسترا",
+    "name_en": "eXtra Electronics",
+    "official_url": "https://www.extra.com/en-sa",
+    "app_store_url": "https://apps.apple.com/sa/app/extra/id1037456196",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.extra.android",
+    "categories": [
+      "electronics"
+    ],
+    "affiliate_program": {
+      "exists": true,
+      "program_name": "eXtra Affiliate via ArabClicks",
+      "official_url": "https://www.arabclicks.com",
+      "network": "ArabClicks",
+      "commission_range": "2-4%",
+      "cookie_window_days": 30,
+      "deep_link_support": true,
+      "verified_date": "2025-04"
+    },
+    "integration": {
+      "type": "manual_redirect",
+      "has_public_api": false,
+      "search_method": "manual_redirect",
+      "deep_link_format": "https://www.extra.com/en-sa/search?q={query}",
+      "status": "ready_for_integration",
+      "difficulty": "medium",
+      "notes": "Via ArabClicks network."
+    },
+    "legal": {
+      "tos_allows_redirect": true,
+      "tos_allows_price_display": false,
+      "risk_level": "low"
+    },
+    "priority_score": 7
+  },
+  {
+    "platform_id": "lulu_sa",
+    "name_ar": "لولو هايبرماركت",
+    "name_en": "LuLu Hypermarket Saudi Arabia",
+    "official_url": "https://www.luluhypermarket.com/en-sa",
+    "app_store_url": "https://apps.apple.com/sa/app/lulu-hypermarket/id1099755803",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.lulu.android",
+    "categories": [
+      "groceries",
+      "general",
+      "electronics"
+    ],
+    "affiliate_program": {
+      "exists": false,
+      "program_name": null,
+      "official_url": null,
+      "network": null,
+      "commission_range": null,
+      "cookie_window_days": null,
+      "deep_link_support": false,
+      "verified_date": "2025-04"
+    },
+    "integration": {
+      "type": "manual_redirect",
+      "has_public_api": false,
+      "search_method": "manual_redirect",
+      "deep_link_format": "https://www.luluhypermarket.com/en-sa/search?q={query}",
+      "status": "ready_for_integration",
+      "difficulty": "low",
+      "action_needed": "contact_business_team",
+      "notes": "No public affiliate program found. Direct redirect only. No price shown."
+    },
+    "legal": {
+      "tos_allows_redirect": true,
+      "tos_allows_price_display": false,
+      "risk_level": "low"
+    },
+    "priority_score": 6
+  },
+  {
+    "platform_id": "carrefour_sa",
+    "name_ar": "كارفور السعودية",
+    "name_en": "Carrefour Saudi Arabia",
+    "official_url": "https://www.carrefourksa.com",
+    "app_store_url": "https://apps.apple.com/sa/app/carrefour-ksa/id918478872",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.carrefour.ksa",
+    "categories": [
+      "groceries",
+      "general",
+      "electronics"
+    ],
+    "affiliate_program": {
+      "exists": true,
+      "program_name": "Carrefour KSA via DCMnetwork",
+      "official_url": "https://www.dcmnetwork.com",
+      "network": "DCMnetwork / FlyMedia",
+      "commission_range": "2-5%",
+      "cookie_window_days": 30,
+      "deep_link_support": true,
+      "verified_date": "2025-04"
+    },
+    "integration": {
+      "type": "manual_redirect",
+      "has_public_api": false,
+      "search_method": "manual_redirect",
+      "deep_link_format": "https://www.carrefourksa.com/mafsau/en/search?keyword={query}",
+      "status": "ready_for_integration",
+      "difficulty": "medium",
+      "notes": "Via DCMnetwork / FlyMedia. Register there for affiliate links."
+    },
+    "legal": {
+      "tos_allows_redirect": true,
+      "tos_allows_price_display": false,
+      "risk_level": "low"
+    },
+    "priority_score": 6
+  },
+  {
+    "platform_id": "panda_sa",
+    "name_ar": "بنده",
+    "name_en": "Panda Saudi Arabia",
+    "official_url": "https://www.pandamart.com",
+    "app_store_url": "https://apps.apple.com/sa/app/panda/id1037006701",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.panda.android",
+    "categories": [
+      "groceries"
+    ],
+    "affiliate_program": {
+      "exists": false,
+      "program_name": null,
+      "official_url": null,
+      "network": null,
+      "commission_range": null,
+      "cookie_window_days": null,
+      "deep_link_support": false,
+      "verified_date": "2025-04"
+    },
+    "integration": {
+      "type": "manual_redirect",
+      "has_public_api": false,
+      "search_method": "manual_redirect",
+      "deep_link_format": "https://www.pandamart.com/",
+      "status": "redirect_only",
+      "action_needed": "contact_business_team",
+      "notes": "No public affiliate program. Direct redirect to homepage only. No price shown."
+    },
+    "legal": {
+      "tos_allows_redirect": true,
+      "tos_allows_price_display": false,
+      "risk_level": "low"
+    },
+    "priority_score": 4
+  },
+  {
+    "platform_id": "danube_sa",
+    "name_ar": "الدانوب",
+    "name_en": "Danube Online",
+    "official_url": "https://www.danube.sa",
+    "app_store_url": "https://apps.apple.com/sa/app/danube-online/id1465781610",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.danube.app",
+    "categories": [
+      "groceries"
+    ],
+    "affiliate_program": {
+      "exists": false,
+      "program_name": null,
+      "network": null,
+      "verified_date": "2025-04"
+    },
+    "integration": {
+      "type": "manual_redirect",
+      "has_public_api": false,
+      "search_method": "manual_redirect",
+      "deep_link_format": "https://www.danube.sa/",
+      "status": "redirect_only",
+      "action_needed": "contact_business_team",
+      "notes": "No public affiliate. Part of BinDawood Holding. Redirect only."
+    },
+    "legal": {
+      "tos_allows_redirect": true,
+      "tos_allows_price_display": false,
+      "risk_level": "low"
+    },
+    "priority_score": 3
+  },
+  {
+    "platform_id": "bindawood_sa",
+    "name_ar": "بن داود",
+    "name_en": "BinDawood",
+    "official_url": "https://www.bindawood.com",
+    "app_store_url": "https://apps.apple.com/sa/app/bindawood/id1469553943",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.bindawood.app",
+    "categories": [
+      "groceries"
+    ],
+    "affiliate_program": {
+      "exists": false,
+      "network": null,
+      "verified_date": "2025-04"
+    },
+    "integration": {
+      "type": "manual_redirect",
+      "has_public_api": false,
+      "search_method": "manual_redirect",
+      "deep_link_format": "https://www.bindawood.com/",
+      "status": "redirect_only",
+      "action_needed": "contact_business_team",
+      "notes": "No public affiliate program. Redirect only."
+    },
+    "legal": {
+      "tos_allows_redirect": true,
+      "tos_allows_price_display": false,
+      "risk_level": "low"
+    },
+    "priority_score": 3
+  },
+  {
+    "platform_id": "othaim_sa",
+    "name_ar": "العثيم",
+    "name_en": "Al Othaim Markets",
+    "official_url": "https://www.othaim.sa",
+    "app_store_url": "https://apps.apple.com/sa/app/al-othaim-markets/id1327768946",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.othaim.app",
+    "categories": [
+      "groceries"
+    ],
+    "affiliate_program": {
+      "exists": false,
+      "network": null,
+      "verified_date": "2025-04"
+    },
+    "integration": {
+      "type": "manual_redirect",
+      "has_public_api": false,
+      "search_method": "manual_redirect",
+      "deep_link_format": "https://www.othaim.sa/",
+      "status": "redirect_only",
+      "action_needed": "contact_business_team",
+      "notes": "No public affiliate. Partners with Amazon.sa for some delivery. Redirect only."
+    },
+    "legal": {
+      "tos_allows_redirect": true,
+      "tos_allows_price_display": false,
+      "risk_level": "low"
+    },
+    "priority_score": 3
+  },
+  {
+    "platform_id": "nahdi_sa",
+    "name_ar": "صيدليات النهدي",
+    "name_en": "Nahdi Pharmacy",
+    "official_url": "https://www.nahdi.sa",
+    "app_store_url": "https://apps.apple.com/sa/app/nahdi-pharmacy/id875832193",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.nahdi.app",
+    "categories": [
+      "pharmacy",
+      "health",
+      "beauty"
+    ],
+    "affiliate_program": {
+      "exists": false,
+      "network": null,
+      "verified_date": "2025-04"
+    },
+    "integration": {
+      "type": "manual_redirect",
+      "has_public_api": false,
+      "search_method": "manual_redirect",
+      "deep_link_format": "https://www.nahdi.sa/en/search?q={query}",
+      "status": "redirect_only",
+      "action_needed": "contact_business_team",
+      "notes": "No public affiliate program. Enterprise-only partnerships. Redirect only."
+    },
+    "legal": {
+      "tos_allows_redirect": true,
+      "tos_allows_price_display": false,
+      "risk_level": "low"
+    },
+    "priority_score": 5
+  },
+  {
+    "platform_id": "white_pharmacy_sa",
+    "name_ar": "وايت فارمسي",
+    "name_en": "White Pharmacy",
+    "official_url": "https://whitepharmacy.com.sa",
+    "app_store_url": null,
+    "play_store_url": null,
+    "categories": [
+      "pharmacy",
+      "health"
+    ],
+    "affiliate_program": {
+      "exists": null,
+      "network": null,
+      "verified_date": "2025-04"
+    },
+    "integration": {
+      "type": "manual_redirect",
+      "has_public_api": false,
+      "search_method": "manual_redirect",
+      "deep_link_format": "https://whitepharmacy.com.sa/search?q={query}",
+      "status": "no_official_integration_found",
+      "action_needed": "contact_business_team",
+      "notes": "Affiliate status unclear. Requires verification with business team."
+    },
+    "legal": {
+      "tos_allows_redirect": true,
+      "tos_allows_price_display": false,
+      "risk_level": "low"
+    },
+    "priority_score": 4
+  },
+  {
+    "platform_id": "hungerstation_sa",
+    "name_ar": "هنقرستيشن",
+    "name_en": "HungerStation",
+    "official_url": "https://hungerstation.com/sa-ar",
+    "app_store_url": "https://apps.apple.com/sa/app/hungerstation/id689310380",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.hungerstation.android",
+    "categories": [
+      "food_delivery"
+    ],
+    "affiliate_program": {
+      "exists": false,
+      "network": null,
+      "verified_date": "2025-04"
+    },
+    "integration": {
+      "type": "manual_redirect",
+      "has_public_api": false,
+      "search_method": "app_redirect",
+      "deep_link_format": "https://hungerstation.com/sa-ar/",
+      "status": "redirect_only",
+      "action_needed": "contact_business_team",
+      "redirect_label_ar": "يفتح التطبيق مباشرة",
+      "notes": "No public affiliate. User referral only. B2B partnership needed. Labeled as app redirect."
+    },
+    "legal": {
+      "tos_allows_redirect": true,
+      "tos_allows_price_display": false,
+      "risk_level": "low"
+    },
+    "priority_score": 2
+  },
+  {
+    "platform_id": "toyou_sa",
+    "name_ar": "تو يو",
+    "name_en": "ToYou Delivery",
+    "official_url": "https://toyou.sa",
+    "app_store_url": "https://apps.apple.com/sa/app/toyou/id1529778080",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.toyou.app",
+    "categories": [
+      "food_delivery"
+    ],
+    "affiliate_program": {
+      "exists": false,
+      "network": null,
+      "verified_date": "2025-04"
+    },
+    "integration": {
+      "type": "manual_redirect",
+      "has_public_api": false,
+      "search_method": "app_redirect",
+      "deep_link_format": "https://toyou.sa/",
+      "status": "redirect_only",
+      "action_needed": "contact_business_team",
+      "redirect_label_ar": "يفتح التطبيق مباشرة",
+      "notes": "No public affiliate program. Redirect to app/web only."
+    },
+    "legal": {
+      "tos_allows_redirect": true,
+      "tos_allows_price_display": false,
+      "risk_level": "low"
+    },
+    "priority_score": 2
+  },
+  {
+    "platform_id": "talabat_sa",
+    "name_ar": "طلبات السعودية",
+    "name_en": "Talabat Saudi Arabia",
+    "official_url": "https://www.talabat.com/saudi-arabia",
+    "app_store_url": "https://apps.apple.com/sa/app/talabat/id358928735",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.talabat",
+    "categories": [
+      "food_delivery"
+    ],
+    "affiliate_program": {
+      "exists": false,
+      "network": null,
+      "verified_date": "2025-04"
+    },
+    "integration": {
+      "type": "manual_redirect",
+      "has_public_api": false,
+      "search_method": "app_redirect",
+      "deep_link_format": "https://www.talabat.com/saudi-arabia",
+      "status": "redirect_only",
+      "action_needed": "contact_business_team",
+      "redirect_label_ar": "يفتح التطبيق مباشرة",
+      "notes": "B2B referral model only (restaurant onboarding). No consumer affiliate."
+    },
+    "legal": {
+      "tos_allows_redirect": true,
+      "tos_allows_price_display": false,
+      "risk_level": "low"
+    },
+    "priority_score": 2
+  },
+  {
+    "platform_id": "noon_food_sa",
+    "name_ar": "نون فود",
+    "name_en": "Noon Food",
+    "official_url": "https://food.noon.com/saudi-ar",
+    "app_store_url": "https://apps.apple.com/sa/app/noon-food/id1473418914",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.noon.food",
+    "categories": [
+      "food_delivery"
+    ],
+    "affiliate_program": {
+      "exists": false,
+      "network": null,
+      "verified_date": "2025-04"
+    },
+    "integration": {
+      "type": "manual_redirect",
+      "has_public_api": false,
+      "search_method": "app_redirect",
+      "deep_link_format": "https://food.noon.com/saudi-ar/",
+      "status": "redirect_only",
+      "action_needed": "contact_business_team",
+      "redirect_label_ar": "يفتح التطبيق مباشرة",
+      "notes": "No affiliate for food. Different model from noon.com retail."
+    },
+    "legal": {
+      "tos_allows_redirect": true,
+      "tos_allows_price_display": false,
+      "risk_level": "low"
+    },
+    "priority_score": 2
+  },
+  {
+    "platform_id": "shein_sa",
+    "name_ar": "شي إن السعودية",
+    "name_en": "SHEIN Saudi Arabia",
+    "official_url": "https://sa.shein.com",
+    "app_store_url": "https://apps.apple.com/sa/app/shein-online-fashion/id878577184",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.zzkko",
+    "categories": [
+      "fashion",
+      "beauty"
+    ],
+    "affiliate_program": {
+      "exists": true,
+      "program_name": "SHEIN Affiliate",
+      "official_url": "https://cj.com",
+      "network": "CJ Affiliate / MyLead",
+      "commission_range": "10-20%",
+      "cookie_window_days": 30,
+      "deep_link_support": true,
+      "verified_date": "2025-04"
+    },
+    "integration": {
+      "type": "affiliate_redirect",
+      "has_public_api": false,
+      "search_method": "affiliate_link_with_keyword",
+      "deep_link_format": "https://sa.shein.com/pdsearch/{query}/?ici=s_newlistpage_listpage_adp_1&src_identifier=fc%3DMen%60sc%3DMEN",
+      "status": "ready_for_integration",
+      "difficulty": "medium",
+      "notes": "Via CJ Affiliate or MyLead. Register on those networks."
+    },
+    "legal": {
+      "tos_allows_redirect": true,
+      "tos_allows_price_display": false,
+      "risk_level": "low"
+    },
+    "priority_score": 5
+  },
+  {
+    "platform_id": "namshi_sa",
+    "name_ar": "نمشي",
+    "name_en": "Namshi Saudi Arabia",
+    "official_url": "https://www.namshi.com/sa-ar",
+    "app_store_url": "https://apps.apple.com/sa/app/namshi/id554568013",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.namshi.android",
+    "categories": [
+      "fashion",
+      "sports",
+      "beauty"
+    ],
+    "affiliate_program": {
+      "exists": true,
+      "program_name": "Namshi Affiliate via ArabClicks",
+      "official_url": "https://www.arabclicks.com",
+      "network": "ArabClicks / DCMnetwork / Optimise MENA",
+      "commission_range": "5-10%",
+      "cookie_window_days": 30,
+      "deep_link_support": true,
+      "verified_date": "2025-04"
+    },
+    "integration": {
+      "type": "affiliate_redirect",
+      "has_public_api": false,
+      "search_method": "affiliate_link_with_keyword",
+      "deep_link_format": "https://www.namshi.com/sa-ar/search/?q={query}",
+      "status": "ready_for_integration",
+      "difficulty": "medium",
+      "notes": "Via ArabClicks or DCMnetwork. Primary regional affiliate network."
+    },
+    "legal": {
+      "tos_allows_redirect": true,
+      "tos_allows_price_display": false,
+      "risk_level": "low"
+    },
+    "priority_score": 6
+  },
+  {
+    "platform_id": "6thstreet_sa",
+    "name_ar": "السادس ستريت",
+    "name_en": "6thStreet",
+    "official_url": "https://en-sa.6thstreet.com",
+    "app_store_url": "https://apps.apple.com/sa/app/6thstreet/id1072384748",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.6thstreet.app",
+    "categories": [
+      "fashion",
+      "sports",
+      "beauty"
+    ],
+    "affiliate_program": {
+      "exists": true,
+      "program_name": "6thStreet Affiliate via ArabClicks",
+      "official_url": "https://www.arabclicks.com",
+      "network": "ArabClicks / DCMnetwork / Optimise MENA",
+      "commission_range": "5-8%",
+      "cookie_window_days": 30,
+      "deep_link_support": true,
+      "verified_date": "2025-04"
+    },
+    "integration": {
+      "type": "affiliate_redirect",
+      "has_public_api": false,
+      "search_method": "affiliate_link_with_keyword",
+      "deep_link_format": "https://en-sa.6thstreet.com/search/?q={query}",
+      "status": "ready_for_integration",
+      "difficulty": "medium",
+      "notes": "Via ArabClicks or DCMnetwork."
+    },
+    "legal": {
+      "tos_allows_redirect": true,
+      "tos_allows_price_display": false,
+      "risk_level": "low"
+    },
+    "priority_score": 6
+  },
+  {
+    "platform_id": "hm_sa",
+    "name_ar": "إيش آند إم السعودية",
+    "name_en": "H&M Saudi Arabia",
+    "official_url": "https://www2.hm.com/ar_sa",
+    "app_store_url": "https://apps.apple.com/sa/app/h-m/id834264911",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.hm.goe",
+    "categories": [
+      "fashion"
+    ],
+    "affiliate_program": {
+      "exists": true,
+      "program_name": "H&M Affiliate via ArabClicks",
+      "official_url": "https://www.arabclicks.com",
+      "network": "ArabClicks",
+      "commission_range": "5-7%",
+      "cookie_window_days": 30,
+      "deep_link_support": true,
+      "verified_date": "2025-04"
+    },
+    "integration": {
+      "type": "affiliate_redirect",
+      "has_public_api": false,
+      "search_method": "affiliate_link_with_keyword",
+      "deep_link_format": "https://www2.hm.com/ar_sa/search-results.html?q={query}",
+      "status": "ready_for_integration",
+      "difficulty": "medium",
+      "notes": "Via ArabClicks. Register at arabclicks.com."
+    },
+    "legal": {
+      "tos_allows_redirect": true,
+      "tos_allows_price_display": false,
+      "risk_level": "low"
+    },
+    "priority_score": 5
+  }
+]

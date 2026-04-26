@@ -1,0 +1,62 @@
+[
+  {
+    "id": "nike_air_max_270",
+    "product_name_ar": "حذاء نايكي اير ماكس 270",
+    "product_name_en": "Nike Air Max 270",
+    "category": "fashion",
+    "brand": "Nike",
+    "search_keywords": ["نايكي", "nike air max", "حذاء نايكي", "air max 270"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 399, "delivery_fee": 0, "total_price": 399, "product_url": "https://www.amazon.sa/s?k=nike+air+max+270", "affiliate_url": "https://www.amazon.sa/s?k=nike+air+max+270&tag=YOUR_TAG_HERE", "last_verified": "2025-04-21", "verified_by": "manual", "confidence": "medium", "in_stock": true },
+      { "platform_id": "noon_sa", "platform_name_ar": "نون", "platform_name_en": "Noon SA", "price": 379, "delivery_fee": 0, "total_price": 379, "product_url": "https://www.noon.com/saudi-ar/?q=nike+air+max+270", "affiliate_url": "https://www.noon.com/saudi-ar/?q=nike+air+max+270", "last_verified": "2025-04-21", "verified_by": "manual", "confidence": "medium", "in_stock": true }
+    ]
+  },
+  {
+    "id": "adidas_ultraboost_23",
+    "product_name_ar": "حذاء اديداس الترابوست 23",
+    "product_name_en": "Adidas Ultraboost 23",
+    "category": "fashion",
+    "brand": "Adidas",
+    "search_keywords": ["اديداس", "adidas ultraboost", "حذاء اديداس", "ultraboost"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 549, "delivery_fee": 0, "total_price": 549, "product_url": "https://www.amazon.sa/s?k=adidas+ultraboost+23", "affiliate_url": "https://www.amazon.sa/s?k=adidas+ultraboost+23&tag=YOUR_TAG_HERE", "last_verified": "2025-04-19", "verified_by": "manual", "confidence": "medium", "in_stock": true },
+      { "platform_id": "noon_sa", "platform_name_ar": "نون", "platform_name_en": "Noon SA", "price": 519, "delivery_fee": 0, "total_price": 519, "product_url": "https://www.noon.com/saudi-ar/?q=adidas+ultraboost", "affiliate_url": "https://www.noon.com/saudi-ar/?q=adidas+ultraboost", "last_verified": "2025-04-19", "verified_by": "manual", "confidence": "medium", "in_stock": true }
+    ]
+  },
+  {
+    "id": "levis_501_jeans",
+    "product_name_ar": "جينز ليفايز 501 الأصلي",
+    "product_name_en": "Levi's 501 Original Jeans",
+    "category": "fashion",
+    "brand": "Levi's",
+    "search_keywords": ["ليفايز", "levis 501", "جينز", "levi's"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 259, "delivery_fee": 0, "total_price": 259, "product_url": "https://www.amazon.sa/s?k=levis+501+jeans", "affiliate_url": "https://www.amazon.sa/s?k=levis+501+jeans&tag=YOUR_TAG_HERE", "last_verified": "2025-04-18", "verified_by": "manual", "confidence": "medium", "in_stock": true },
+      { "platform_id": "noon_sa", "platform_name_ar": "نون", "platform_name_en": "Noon SA", "price": 239, "delivery_fee": 0, "total_price": 239, "product_url": "https://www.noon.com/saudi-ar/?q=levis+501", "affiliate_url": "https://www.noon.com/saudi-ar/?q=levis+501", "last_verified": "2025-04-18", "verified_by": "manual", "confidence": "medium", "in_stock": true }
+    ]
+  },
+  {
+    "id": "polo_ralph_lauren_tshirt",
+    "product_name_ar": "تيشيرت بولو رالف لورين",
+    "product_name_en": "Polo Ralph Lauren T-Shirt",
+    "category": "fashion",
+    "brand": "Ralph Lauren",
+    "search_keywords": ["بولو", "polo ralph lauren", "تيشيرت بولو", "ralph lauren"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 189, "delivery_fee": 0, "total_price": 189, "product_url": "https://www.amazon.sa/s?k=polo+ralph+lauren+tshirt", "affiliate_url": "https://www.amazon.sa/s?k=polo+ralph+lauren+tshirt&tag=YOUR_TAG_HERE", "last_verified": "2025-04-20", "verified_by": "manual", "confidence": "medium", "in_stock": true },
+      { "platform_id": "noon_sa", "platform_name_ar": "نون", "platform_name_en": "Noon SA", "price": 175, "delivery_fee": 0, "total_price": 175, "product_url": "https://www.noon.com/saudi-ar/?q=polo+ralph+lauren", "affiliate_url": "https://www.noon.com/saudi-ar/?q=polo+ralph+lauren", "last_verified": "2025-04-20", "verified_by": "manual", "confidence": "medium", "in_stock": true }
+    ]
+  },
+  {
+    "id": "gucci_sunglasses",
+    "product_name_ar": "نظارة قوتشي شمسية",
+    "product_name_en": "Gucci Sunglasses",
+    "category": "fashion",
+    "brand": "Gucci",
+    "search_keywords": ["نظارة قوتشي", "gucci sunglasses", "قوتشي", "نظارات شمسية"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 1299, "delivery_fee": 0, "total_price": 1299, "product_url": "https://www.amazon.sa/s?k=gucci+sunglasses", "affiliate_url": "https://www.amazon.sa/s?k=gucci+sunglasses&tag=YOUR_TAG_HERE", "last_verified": "2025-04-17", "verified_by": "manual", "confidence": "low", "in_stock": true },
+      { "platform_id": "noon_sa", "platform_name_ar": "نون", "platform_name_en": "Noon SA", "price": 1249, "delivery_fee": 0, "total_price": 1249, "product_url": "https://www.noon.com/saudi-ar/?q=gucci+sunglasses", "affiliate_url": "https://www.noon.com/saudi-ar/?q=gucci+sunglasses", "last_verified": "2025-04-17", "verified_by": "manual", "confidence": "low", "in_stock": true }
+    ]
+  }
+]

@@ -1,0 +1,132 @@
+[
+  {
+    "id": "riyadh",
+    "name_ar": "الرياض",
+    "name_en": "Riyadh",
+    "region": "Riyadh Region",
+    "coordinates": {
+      "lat": 24.7136,
+      "lng": 46.6753
+    }
+  },
+  {
+    "id": "jeddah",
+    "name_ar": "جدة",
+    "name_en": "Jeddah",
+    "region": "Makkah Region",
+    "coordinates": {
+      "lat": 21.4858,
+      "lng": 39.1925
+    }
+  },
+  {
+    "id": "makkah",
+    "name_ar": "مكة المكرمة",
+    "name_en": "Makkah",
+    "region": "Makkah Region",
+    "coordinates": {
+      "lat": 21.3891,
+      "lng": 39.8579
+    }
+  },
+  {
+    "id": "madinah",
+    "name_ar": "المدينة المنورة",
+    "name_en": "Madinah",
+    "region": "Madinah Region",
+    "coordinates": {
+      "lat": 24.4672,
+      "lng": 39.6151
+    }
+  },
+  {
+    "id": "dammam",
+    "name_ar": "الدمام",
+    "name_en": "Dammam",
+    "region": "Eastern Province",
+    "coordinates": {
+      "lat": 26.4207,
+      "lng": 50.0888
+    }
+  },
+  {
+    "id": "khobar",
+    "name_ar": "الخبر",
+    "name_en": "Al Khobar",
+    "region": "Eastern Province",
+    "coordinates": {
+      "lat": 26.2172,
+      "lng": 50.1971
+    }
+  },
+  {
+    "id": "taif",
+    "name_ar": "الطائف",
+    "name_en": "Taif",
+    "region": "Makkah Region",
+    "coordinates": {
+      "lat": 21.2854,
+      "lng": 40.4147
+    }
+  },
+  {
+    "id": "tabuk",
+    "name_ar": "تبوك",
+    "name_en": "Tabuk",
+    "region": "Tabuk Region",
+    "coordinates": {
+      "lat": 28.3835,
+      "lng": 36.5662
+    }
+  },
+  {
+    "id": "buraidah",
+    "name_ar": "بريدة",
+    "name_en": "Buraidah",
+    "region": "Qassim Region",
+    "coordinates": {
+      "lat": 26.326,
+      "lng": 43.975
+    }
+  },
+  {
+    "id": "abha",
+    "name_ar": "أبها",
+    "name_en": "Abha",
+    "region": "Aseer Region",
+    "coordinates": {
+      "lat": 18.2164,
+      "lng": 42.5053
+    }
+  },
+  {
+    "id": "jizan",
+    "name_ar": "جازان",
+    "name_en": "Jizan",
+    "region": "Jizan Region",
+    "coordinates": {
+      "lat": 16.8892,
+      "lng": 42.5511
+    }
+  },
+  {
+    "id": "najran",
+    "name_ar": "نجران",
+    "name_en": "Najran",
+    "region": "Najran Region",
+    "coordinates": {
+      "lat": 17.4922,
+      "lng": 44.1277
+    }
+  },
+  {
+    "id": "hail",
+    "name_ar": "حائل",
+    "name_en": "Ha'il",
+    "region": "Ha'il Region",
+    "coordinates": {
+      "lat": 27.5114,
+      "lng": 41.7208
+    }
+  }
+]

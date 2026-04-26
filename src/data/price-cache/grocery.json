@@ -1,0 +1,125 @@
+[
+  {
+    "id": "almarai_milk_2l",
+    "product_name_ar": "حليب المراعي كامل الدسم 2 لتر",
+    "product_name_en": "Almarai Full Fat Milk 2L",
+    "category": "grocery",
+    "brand": "المراعي",
+    "search_keywords": ["حليب المراعي", "المراعي 2 لتر", "almarai milk", "حليب"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 8.50, "delivery_fee": 0, "total_price": 8.50, "product_url": "https://www.amazon.sa/s?k=almarai+milk+2l", "affiliate_url": "https://www.amazon.sa/s?k=almarai+milk+2l&tag=YOUR_TAG_HERE", "last_verified": "2025-04-22", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "noon_sa", "platform_name_ar": "نون", "platform_name_en": "Noon SA", "price": 8.25, "delivery_fee": 0, "total_price": 8.25, "product_url": "https://www.noon.com/saudi-ar/?q=almarai+milk", "affiliate_url": "https://www.noon.com/saudi-ar/?q=almarai+milk", "last_verified": "2025-04-22", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "lulu_sa", "platform_name_ar": "لولو", "platform_name_en": "LuLu", "price": 7.95, "delivery_fee": 15, "total_price": 22.95, "product_url": "https://www.luluhypermarket.com/en-sa/search?q=almarai+milk", "affiliate_url": "https://www.luluhypermarket.com/en-sa/search?q=almarai+milk", "last_verified": "2025-04-22", "verified_by": "manual", "confidence": "high", "in_stock": true }
+    ]
+  },
+  {
+    "id": "basmati_rice_5kg",
+    "product_name_ar": "أرز بسمتي 5 كيلو",
+    "product_name_en": "Basmati Rice 5kg",
+    "category": "grocery",
+    "brand": "India Gate",
+    "search_keywords": ["أرز بسمتي", "بسمتي", "basmati rice", "أرز 5 كيلو"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 42, "delivery_fee": 0, "total_price": 42, "product_url": "https://www.amazon.sa/s?k=basmati+rice+5kg", "affiliate_url": "https://www.amazon.sa/s?k=basmati+rice+5kg&tag=YOUR_TAG_HERE", "last_verified": "2025-04-21", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "noon_sa", "platform_name_ar": "نون", "platform_name_en": "Noon SA", "price": 39.50, "delivery_fee": 0, "total_price": 39.50, "product_url": "https://www.noon.com/saudi-ar/?q=basmati+rice+5kg", "affiliate_url": "https://www.noon.com/saudi-ar/?q=basmati+rice+5kg", "last_verified": "2025-04-21", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "lulu_sa", "platform_name_ar": "لولو", "platform_name_en": "LuLu", "price": 37.95, "delivery_fee": 15, "total_price": 52.95, "product_url": "https://www.luluhypermarket.com/en-sa/search?q=basmati+rice", "affiliate_url": "https://www.luluhypermarket.com/en-sa/search?q=basmati+rice", "last_verified": "2025-04-21", "verified_by": "manual", "confidence": "high", "in_stock": true }
+    ]
+  },
+  {
+    "id": "nescafe_gold_200g",
+    "product_name_ar": "نسكافيه جولد 200 جرام",
+    "product_name_en": "Nescafe Gold 200g",
+    "category": "grocery",
+    "brand": "Nescafe",
+    "search_keywords": ["نسكافيه", "nescafe gold", "قهوة نسكافيه", "nescafe"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 45, "delivery_fee": 0, "total_price": 45, "product_url": "https://www.amazon.sa/s?k=nescafe+gold+200g", "affiliate_url": "https://www.amazon.sa/s?k=nescafe+gold+200g&tag=YOUR_TAG_HERE", "last_verified": "2025-04-22", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "noon_sa", "platform_name_ar": "نون", "platform_name_en": "Noon SA", "price": 42.75, "delivery_fee": 0, "total_price": 42.75, "product_url": "https://www.noon.com/saudi-ar/?q=nescafe+gold", "affiliate_url": "https://www.noon.com/saudi-ar/?q=nescafe+gold", "last_verified": "2025-04-22", "verified_by": "manual", "confidence": "high", "in_stock": true }
+    ]
+  },
+  {
+    "id": "ariel_powder_5kg",
+    "product_name_ar": "مسحوق غسيل أريال 5 كيلو",
+    "product_name_en": "Ariel Washing Powder 5kg",
+    "category": "grocery",
+    "brand": "Ariel",
+    "search_keywords": ["أريال", "مسحوق غسيل", "ariel powder", "ariel 5kg"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 38, "delivery_fee": 0, "total_price": 38, "product_url": "https://www.amazon.sa/s?k=ariel+washing+powder+5kg", "affiliate_url": "https://www.amazon.sa/s?k=ariel+washing+powder+5kg&tag=YOUR_TAG_HERE", "last_verified": "2025-04-20", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "noon_sa", "platform_name_ar": "نون", "platform_name_en": "Noon SA", "price": 36.50, "delivery_fee": 0, "total_price": 36.50, "product_url": "https://www.noon.com/saudi-ar/?q=ariel+5kg", "affiliate_url": "https://www.noon.com/saudi-ar/?q=ariel+5kg", "last_verified": "2025-04-20", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "lulu_sa", "platform_name_ar": "لولو", "platform_name_en": "LuLu", "price": 34.95, "delivery_fee": 15, "total_price": 49.95, "product_url": "https://www.luluhypermarket.com/en-sa/search?q=ariel", "affiliate_url": "https://www.luluhypermarket.com/en-sa/search?q=ariel", "last_verified": "2025-04-20", "verified_by": "manual", "confidence": "medium", "in_stock": true }
+    ]
+  },
+  {
+    "id": "lipton_yellow_100bags",
+    "product_name_ar": "شاي ليبتون الأصفر 100 كيس",
+    "product_name_en": "Lipton Yellow Label Tea 100 bags",
+    "category": "grocery",
+    "brand": "Lipton",
+    "search_keywords": ["شاي ليبتون", "lipton tea", "ليبتون أصفر", "شاي"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 18.50, "delivery_fee": 0, "total_price": 18.50, "product_url": "https://www.amazon.sa/s?k=lipton+yellow+label+100", "affiliate_url": "https://www.amazon.sa/s?k=lipton+yellow+label+100&tag=YOUR_TAG_HERE", "last_verified": "2025-04-22", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "noon_sa", "platform_name_ar": "نون", "platform_name_en": "Noon SA", "price": 17.25, "delivery_fee": 0, "total_price": 17.25, "product_url": "https://www.noon.com/saudi-ar/?q=lipton+tea+100", "affiliate_url": "https://www.noon.com/saudi-ar/?q=lipton+tea+100", "last_verified": "2025-04-22", "verified_by": "manual", "confidence": "high", "in_stock": true }
+    ]
+  },
+  {
+    "id": "pampers_newborn_120",
+    "product_name_ar": "حفاضات بامبرز نيوبورن 120 حبة",
+    "product_name_en": "Pampers Newborn 120 pcs",
+    "category": "grocery",
+    "brand": "Pampers",
+    "search_keywords": ["حفاضات بامبرز", "pampers", "بامبرز نيوبورن", "حفاضات"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 89, "delivery_fee": 0, "total_price": 89, "product_url": "https://www.amazon.sa/s?k=pampers+newborn+120", "affiliate_url": "https://www.amazon.sa/s?k=pampers+newborn+120&tag=YOUR_TAG_HERE", "last_verified": "2025-04-21", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "noon_sa", "platform_name_ar": "نون", "platform_name_en": "Noon SA", "price": 85.50, "delivery_fee": 0, "total_price": 85.50, "product_url": "https://www.noon.com/saudi-ar/?q=pampers+newborn", "affiliate_url": "https://www.noon.com/saudi-ar/?q=pampers+newborn", "last_verified": "2025-04-21", "verified_by": "manual", "confidence": "high", "in_stock": true }
+    ]
+  },
+  {
+    "id": "sunsilk_shampoo_700ml",
+    "product_name_ar": "شامبو صنسيلك 700 مل",
+    "product_name_en": "Sunsilk Shampoo 700ml",
+    "category": "grocery",
+    "brand": "Sunsilk",
+    "search_keywords": ["شامبو سنسيلك", "sunsilk shampoo", "صنسيلك", "شامبو"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 22, "delivery_fee": 0, "total_price": 22, "product_url": "https://www.amazon.sa/s?k=sunsilk+shampoo+700ml", "affiliate_url": "https://www.amazon.sa/s?k=sunsilk+shampoo+700ml&tag=YOUR_TAG_HERE", "last_verified": "2025-04-20", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "noon_sa", "platform_name_ar": "نون", "platform_name_en": "Noon SA", "price": 20.75, "delivery_fee": 0, "total_price": 20.75, "product_url": "https://www.noon.com/saudi-ar/?q=sunsilk+shampoo", "affiliate_url": "https://www.noon.com/saudi-ar/?q=sunsilk+shampoo", "last_verified": "2025-04-20", "verified_by": "manual", "confidence": "high", "in_stock": true }
+    ]
+  },
+  {
+    "id": "pepsi_355ml_24pack",
+    "product_name_ar": "بيبسي كولا 355 مل × 24",
+    "product_name_en": "Pepsi Cola 355ml x24",
+    "category": "grocery",
+    "brand": "Pepsi",
+    "search_keywords": ["بيبسي", "pepsi", "بيبسي كولا", "مشروبات غازية"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 29.50, "delivery_fee": 0, "total_price": 29.50, "product_url": "https://www.amazon.sa/s?k=pepsi+24+pack", "affiliate_url": "https://www.amazon.sa/s?k=pepsi+24+pack&tag=YOUR_TAG_HERE", "last_verified": "2025-04-22", "verified_by": "manual", "confidence": "medium", "in_stock": true },
+      { "platform_id": "noon_sa", "platform_name_ar": "نون", "platform_name_en": "Noon SA", "price": 27.95, "delivery_fee": 0, "total_price": 27.95, "product_url": "https://www.noon.com/saudi-ar/?q=pepsi+24", "affiliate_url": "https://www.noon.com/saudi-ar/?q=pepsi+24", "last_verified": "2025-04-22", "verified_by": "manual", "confidence": "medium", "in_stock": true }
+    ]
+  },
+  {
+    "id": "safi_oil_1_8l",
+    "product_name_ar": "زيت صافي للطهي 1.8 لتر",
+    "product_name_en": "Safi Cooking Oil 1.8L",
+    "category": "grocery",
+    "brand": "صافي",
+    "search_keywords": ["زيت صافي", "زيت طهي", "safi oil", "زيت نباتي"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 12.50, "delivery_fee": 0, "total_price": 12.50, "product_url": "https://www.amazon.sa/s?k=safi+cooking+oil", "affiliate_url": "https://www.amazon.sa/s?k=safi+cooking+oil&tag=YOUR_TAG_HERE", "last_verified": "2025-04-22", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "lulu_sa", "platform_name_ar": "لولو", "platform_name_en": "LuLu", "price": 11.25, "delivery_fee": 15, "total_price": 26.25, "product_url": "https://www.luluhypermarket.com/en-sa/search?q=safi+oil", "affiliate_url": "https://www.luluhypermarket.com/en-sa/search?q=safi+oil", "last_verified": "2025-04-22", "verified_by": "manual", "confidence": "high", "in_stock": true }
+    ]
+  },
+  {
+    "id": "dove_soap_6pack",
+    "product_name_ar": "صابون دوف 6 قطع",
+    "product_name_en": "Dove Beauty Soap 6 bars",
+    "category": "grocery",
+    "brand": "Dove",
+    "search_keywords": ["صابون دوف", "dove soap", "دوف", "صابون"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 26.50, "delivery_fee": 0, "total_price": 26.50, "product_url": "https://www.amazon.sa/s?k=dove+soap+6+bars", "affiliate_url": "https://www.amazon.sa/s?k=dove+soap+6+bars&tag=YOUR_TAG_HERE", "last_verified": "2025-04-20", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "noon_sa", "platform_name_ar": "نون", "platform_name_en": "Noon SA", "price": 24.95, "delivery_fee": 0, "total_price": 24.95, "product_url": "https://www.noon.com/saudi-ar/?q=dove+soap", "affiliate_url": "https://www.noon.com/saudi-ar/?q=dove+soap", "last_verified": "2025-04-20", "verified_by": "manual", "confidence": "high", "in_stock": true }
+    ]
+  }
+]

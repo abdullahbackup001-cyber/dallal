@@ -1,0 +1,74 @@
+[
+  {
+    "id": "vitamin_d_10000",
+    "product_name_ar": "فيتامين د 10000 وحدة 90 كبسولة",
+    "product_name_en": "Vitamin D3 10000 IU 90 Capsules",
+    "category": "pharmacy",
+    "brand": "Now Foods",
+    "search_keywords": ["فيتامين د", "vitamin d", "فيتامين d 10000", "vitamin d3"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 49.50, "delivery_fee": 0, "total_price": 49.50, "product_url": "https://www.amazon.sa/s?k=vitamin+d3+10000iu", "affiliate_url": "https://www.amazon.sa/s?k=vitamin+d3+10000iu&tag=YOUR_TAG_HERE", "last_verified": "2025-04-21", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "noon_sa", "platform_name_ar": "نون", "platform_name_en": "Noon SA", "price": 45.75, "delivery_fee": 0, "total_price": 45.75, "product_url": "https://www.noon.com/saudi-ar/?q=vitamin+d3+10000", "affiliate_url": "https://www.noon.com/saudi-ar/?q=vitamin+d3+10000", "last_verified": "2025-04-21", "verified_by": "manual", "confidence": "high", "in_stock": true }
+    ]
+  },
+  {
+    "id": "omega3_1000mg_100",
+    "product_name_ar": "أوميجا 3 1000 مج 100 كبسولة",
+    "product_name_en": "Omega-3 Fish Oil 1000mg 100 Capsules",
+    "category": "pharmacy",
+    "brand": "GNC",
+    "search_keywords": ["اوميجا 3", "omega 3", "زيت سمك", "fish oil", "أوميجا"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 65, "delivery_fee": 0, "total_price": 65, "product_url": "https://www.amazon.sa/s?k=omega+3+1000mg+100", "affiliate_url": "https://www.amazon.sa/s?k=omega+3+1000mg+100&tag=YOUR_TAG_HERE", "last_verified": "2025-04-20", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "noon_sa", "platform_name_ar": "نون", "platform_name_en": "Noon SA", "price": 59.50, "delivery_fee": 0, "total_price": 59.50, "product_url": "https://www.noon.com/saudi-ar/?q=omega+3+100+capsules", "affiliate_url": "https://www.noon.com/saudi-ar/?q=omega+3+100+capsules", "last_verified": "2025-04-20", "verified_by": "manual", "confidence": "medium", "in_stock": true }
+    ]
+  },
+  {
+    "id": "panadol_extra_48",
+    "product_name_ar": "بنادول اكسترا 48 قرص",
+    "product_name_en": "Panadol Extra 48 Tablets",
+    "category": "pharmacy",
+    "brand": "Panadol",
+    "search_keywords": ["بنادول", "panadol extra", "مسكن الم", "panadol"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 18.75, "delivery_fee": 0, "total_price": 18.75, "product_url": "https://www.amazon.sa/s?k=panadol+extra+48", "affiliate_url": "https://www.amazon.sa/s?k=panadol+extra+48&tag=YOUR_TAG_HERE", "last_verified": "2025-04-22", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "noon_sa", "platform_name_ar": "نون", "platform_name_en": "Noon SA", "price": 17.50, "delivery_fee": 0, "total_price": 17.50, "product_url": "https://www.noon.com/saudi-ar/?q=panadol+extra+48", "affiliate_url": "https://www.noon.com/saudi-ar/?q=panadol+extra+48", "last_verified": "2025-04-22", "verified_by": "manual", "confidence": "high", "in_stock": true }
+    ]
+  },
+  {
+    "id": "centrum_men_100",
+    "product_name_ar": "سنتروم للرجال 100 قرص",
+    "product_name_en": "Centrum Men 100 Tablets",
+    "category": "pharmacy",
+    "brand": "Centrum",
+    "search_keywords": ["سنتروم", "centrum men", "فيتامينات متعددة", "centrum"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 89, "delivery_fee": 0, "total_price": 89, "product_url": "https://www.amazon.sa/s?k=centrum+men+100", "affiliate_url": "https://www.amazon.sa/s?k=centrum+men+100&tag=YOUR_TAG_HERE", "last_verified": "2025-04-19", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "noon_sa", "platform_name_ar": "نون", "platform_name_en": "Noon SA", "price": 82.50, "delivery_fee": 0, "total_price": 82.50, "product_url": "https://www.noon.com/saudi-ar/?q=centrum+men", "affiliate_url": "https://www.noon.com/saudi-ar/?q=centrum+men", "last_verified": "2025-04-19", "verified_by": "manual", "confidence": "high", "in_stock": true }
+    ]
+  },
+  {
+    "id": "whey_protein_2kg",
+    "product_name_ar": "بروتين واي 2 كيلو",
+    "product_name_en": "Whey Protein 2kg",
+    "category": "pharmacy",
+    "brand": "Optimum Nutrition",
+    "search_keywords": ["بروتين واي", "whey protein", "مكملات رياضية", "whey"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 249, "delivery_fee": 0, "total_price": 249, "product_url": "https://www.amazon.sa/s?k=whey+protein+2kg", "affiliate_url": "https://www.amazon.sa/s?k=whey+protein+2kg&tag=YOUR_TAG_HERE", "last_verified": "2025-04-20", "verified_by": "manual", "confidence": "medium", "in_stock": true },
+      { "platform_id": "noon_sa", "platform_name_ar": "نون", "platform_name_en": "Noon SA", "price": 229, "delivery_fee": 0, "total_price": 229, "product_url": "https://www.noon.com/saudi-ar/?q=whey+protein+2kg", "affiliate_url": "https://www.noon.com/saudi-ar/?q=whey+protein+2kg", "last_verified": "2025-04-20", "verified_by": "manual", "confidence": "medium", "in_stock": true }
+    ]
+  },
+  {
+    "id": "dettol_antiseptic_500ml",
+    "product_name_ar": "ديتول مطهر 500 مل",
+    "product_name_en": "Dettol Antiseptic Liquid 500ml",
+    "category": "pharmacy",
+    "brand": "Dettol",
+    "search_keywords": ["ديتول", "dettol", "مطهر", "antiseptic"],
+    "offers": [
+      { "platform_id": "amazon_sa", "platform_name_ar": "أمازون", "platform_name_en": "Amazon SA", "price": 19.50, "delivery_fee": 0, "total_price": 19.50, "product_url": "https://www.amazon.sa/s?k=dettol+500ml", "affiliate_url": "https://www.amazon.sa/s?k=dettol+500ml&tag=YOUR_TAG_HERE", "last_verified": "2025-04-22", "verified_by": "manual", "confidence": "high", "in_stock": true },
+      { "platform_id": "noon_sa", "platform_name_ar": "نون", "platform_name_en": "Noon SA", "price": 18.25, "delivery_fee": 0, "total_price": 18.25, "product_url": "https://www.noon.com/saudi-ar/?q=dettol+antiseptic+500", "affiliate_url": "https://www.noon.com/saudi-ar/?q=dettol+antiseptic+500", "last_verified": "2025-04-22", "verified_by": "manual", "confidence": "high", "in_stock": true }
+    ]
+  }
+]
